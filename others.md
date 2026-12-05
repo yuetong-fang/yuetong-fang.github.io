@@ -35,7 +35,7 @@ last_modified: 2026-10-02
     <p>
         I participated in the
         <a href="https://ile.in2p3.fr/" target="_blank" class="text-link">Projet de ILE</a>
-        initiative in 2026, helping primary school pupils at École Marcel Callo discover geometry and gain an introduction to mathematical research through hands-on activities.
+        initiative in 2026, helping primary school pupils at École Marcel Callo discover geometry and gain an introduction to mathematical research through presentations and interactive discussions.
     </p>
 
     <p>

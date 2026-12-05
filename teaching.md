@@ -44,14 +44,15 @@ I don't have teachings at the moment :D
     <div class="course-main">
         <span class="course-bullet">2025-2026</span>
         <span class="course-title">Algèbre élémentaire</span>
-        <span class="course-meta">CM+TD L1 MI4. &nbsp;&nbsp;  </span> 
-        <!-- <div class="course-files">
-            <a href="\assets\Feuille 1-1b-corrigé.pdf"  target="_blank">Feuille TD 1,1b-corrigé</a>
-            <a href="assets\fiche_trigo.pdf"  target="_blank">Formules trigos, </a>
-            <a href="assets\Nombre complexes_corr.pdf"  target="_blank"> Nombres Complexes_corr</a>
-            <a href="assets\Fiche_nombres_complexes.pdf"  target="_blank"> Nombres Complexes_fiche</a>
-        </div> -->
+        <span class="course-meta">CM+TD Licence 1, MI4, 38h. &nbsp;&nbsp;  </span> 
     </div>
 </div>
 
+<div class="course-item">
+    <div class="course-main">
+        <span class="course-bullet">2026-2027</span>
+        <span class="course-title">Algèbre élémentaire</span>
+        <span class="course-meta">CM+TD Licence 1, MI3, 19h. &nbsp;&nbsp;  </span> 
+    </div>
+</div>
 

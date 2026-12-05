@@ -32,19 +32,24 @@ last_modified: 2026-10-02
 
 <section class="section">
     <h3 class="section-title">Outreach</h3>
-
     <p>
         I participated in the
-        <a href="https://www.bretagne-pays-de-la-loire.cnrs.fr/fr/cnrsinfo/la-science-taille-xx-elles-une-nouvelle-edition-de-lexposition-celebre-les-femmes" target="_blank" class="text-link">La Science taille XX elles</a>
-        program in Pays de la Loire in 2026.
+        <a href="https://ile.in2p3.fr/" target="_blank" class="text-link">Projet de ILE</a>
+        initiative in 2026, helping primary school pupils at École Marcel Callo discover geometry and gain an introduction to mathematical research through hands-on activities.
     </p>
 
     <p>
-        I volunteered for
+        In 2026, I participated in the
+        <a href="https://www.bretagne-pays-de-la-loire.cnrs.fr/fr/cnrsinfo/la-science-taille-xx-elles-une-nouvelle-edition-de-lexposition-celebre-les-femmes" target="_blank" class="text-link">La Science taille XX elles</a>
+        programme in Pays de la Loire, organised by the CNRS to promote women's contributions to science in France.
+    </p>
+
+    <p>
+        In 2025, I volunteered with
         <a href="https://www.mathenjeans.fr/" target="_blank" class="text-link">MATh.en.JEANS</a>
         at
-        <a href="https://mathenjeans.fr/content/Lycee-Joachim-Du-Bellay-Angers-2025-2026" target="_blank" class="text-link">lycée Joachim Du Bellay</a>
-        in 2025.
+        <a href="https://mathenjeans.fr/content/Lycee-Joachim-Du-Bellay-Angers-2025-2026" target="_blank" class="text-link">Lycée Joachim Du Bellay</a>,
+        supporting high school students in exploring mathematical research through collaborative projects.
     </p>
 </section>
 

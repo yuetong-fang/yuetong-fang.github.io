@@ -1,4 +1,9 @@
 - name: "Algèbre élémentaire"
-  term: 
+  term: 2025 fall, Period 1,2
+  type: "CM+TD"
+  code: "Licence 1"
+
+- name: "Algèbre élémentaire"
+  term: 2026 fall, Period 1
   type: "CM+TD"
   code: "Licence 1"
